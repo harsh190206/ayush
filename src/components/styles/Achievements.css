@@ -1,0 +1,229 @@
+.achievements-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  place-items: center;
+  justify-content: center;
+  position: relative;
+  opacity: 1;
+  height: auto;
+  margin: auto;
+  margin-bottom: 250px;
+  padding: 120px 0px;
+}
+
+.achievements-section h2 {
+  font-size: 70px;
+  line-height: 70px;
+  font-weight: 400;
+  text-align: center;
+  background: linear-gradient(0deg, #0d9488, #ffffff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  margin-top: 50px;
+  margin-bottom: 90px;
+}
+
+.achievements-section h2 > span {
+  font-family: "Geist", sans-serif;
+  font-weight: 300;
+}
+
+.achievements-info {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin: 0px auto;
+}
+
+.achievements-info-box {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.achievements-info-box p {
+  width: 40%;
+  font-size: 18px;
+  font-weight: 300;
+  margin: 0;
+}
+
+.achievements-info-in {
+  display: flex;
+  width: 40%;
+  justify-content: flex-start;
+  gap: 50px;
+}
+
+.achievements-info h4 {
+  font-size: 33px;
+  line-height: 30px;
+  letter-spacing: 0.8px;
+  font-weight: 500;
+  margin: 0;
+  max-width: 400px;
+}
+
+.achievements-timeline {
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3px;
+  height: 100%;
+  background-image: linear-gradient(to top,
+      #f59e0b 20%,
+      var(--accentColor) 50%,
+      transparent 95%);
+  max-height: 0%;
+}
+
+.achievements-dot {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 50%);
+  background-color: #f59e0b;
+  width: 10px;
+  height: 10px;
+  border-radius: 50px;
+  box-shadow: 0px 0px 5px 2px #fbbf24, 0px 0px 15px 8px #f59e0b,
+    0px 0px 110px 20px #fcd34d;
+  animation: achievements-timeline 0.8s linear infinite forwards;
+}
+
+@keyframes achievements-timeline {
+  10%,
+  20%,
+  50%,
+  70%,
+  90% {
+    box-shadow: 0px 0px 5px 2px #fbbf24;
+  }
+
+  10%,
+  30%,
+  0%,
+  100%,
+  64%,
+  80% {
+    box-shadow: 0px 0px 5px 2px #fbbf24, 0px 0px 15px 5px #f59e0b,
+      0px 0px 110px 20px #fcd34d;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .achievements-dot {
+    animation: none;
+    box-shadow: 0px 0px 5px 2px #fbbf24;
+  }
+}
+
+@media only screen and (max-width: 1400px) {
+  .achievements-section h2 {
+    font-size: 50px;
+    line-height: 50px;
+  }
+
+  .achievements-info-box {
+    margin-bottom: 40px;
+  }
+
+  .achievements-info h4 {
+    font-size: 24px;
+  }
+}
+
+@media only screen and (max-width: 900px) {
+  .achievements-section {
+    padding: 80px 30px;
+    margin-bottom: 150px;
+  }
+
+  .achievements-section h2 {
+    font-size: 40px;
+    line-height: 40px;
+    margin-bottom: 60px;
+  }
+
+  .achievements-info-box {
+    flex-direction: column;
+    margin-bottom: 40px;
+  }
+
+  .achievements-info-in {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .achievements-info-box p {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .achievements-info h4 {
+    font-size: 24px;
+  }
+
+  .achievements-timeline {
+    left: 20px;
+    width: 2px;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .achievements-section {
+    padding: 50px 15px;
+    margin-bottom: 100px;
+    align-items: flex-start;
+    place-items: inherit;
+    justify-content: flex-start;
+  }
+
+  .achievements-section h2 {
+    width: 100%;
+    font-size: 32px;
+    line-height: 38px;
+    margin-top: 0px;
+    margin-bottom: 50px;
+    text-align: left;
+  }
+
+  .achievements-info-box {
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 40px;
+    padding-left: 40px;
+  }
+
+  .achievements-info-in {
+    width: 100%;
+    margin-bottom: 10px;
+    flex-direction: column;
+  }
+
+  .achievements-info-box p {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .achievements-info h4 {
+    font-size: 20px;
+    line-height: 24px;
+    max-width: 100%;
+  }
+
+  .achievements-timeline {
+    left: 10px;
+    width: 2px;
+    top: 0;
+  }
+
+  .achievements-dot {
+    width: 8px;
+    height: 8px;
+  }
+}
